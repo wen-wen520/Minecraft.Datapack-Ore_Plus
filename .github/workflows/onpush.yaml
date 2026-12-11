@@ -3,11 +3,11 @@ name: Auto Build On Push via DataPacker
 on:
   push:
     branches:
-      - '26.2'
+      - '*'
 
 jobs:
   datapacker:
-    uses: wen-wen520/workflow-minecraft_datapacker/.github/workflows/datapacker.yaml@v2.2.0
+    uses: wen-wen520/workflow-minecraft_datapacker/.github/workflows/datapacker.yaml@v3
     with:
       # Basic Parameters
       pack_count: 3
